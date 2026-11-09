@@ -1,10 +1,10 @@
 {{ define "main" }}
 
-<!-- QCN Lab: full-width photo carousel directly beneath the university-blue navigation. -->
+<!-- QCN Lab: full-width group photograph beneath the university-blue navigation. -->
 <link rel="stylesheet" href="{{ "css/qcn-carousel.css?v=20261106-1" | relURL }}">
 
 <section class="qcn-photo-carousel qcn-fullbleed-carousel"
-         aria-label="QCN Lab photographs" aria-roledescription="carousel" tabindex="0">
+         aria-label="QCN Lab group photograph">
     <div class="qcn-carousel-track">
         <div class="qcn-carousel-slide qcn-carousel-slide--meeting is-active" aria-hidden="false">
             <img src="{{ "images/carousel/group-meeting.jpg" | relURL }}"
@@ -17,30 +17,8 @@
                 <a href="{{ "/research/" | relURL }}">Explore our research <span aria-hidden="true">↗</span></a>
             </div>
         </div>
-
-        <div class="qcn-carousel-slide qcn-carousel-slide--dinner" aria-hidden="true">
-            <img src="{{ "images/carousel/group-dinner.jpg" | relURL }}"
-                 alt="QCN Lab researchers in a group photograph at dinner"
-                 width="1707" height="1280" loading="lazy">
-            <div class="qcn-carousel-copy">
-                <div class="qcn-carousel-overline">PEOPLE · QCN LAB</div>
-                <h2>Our Research<br>Community</h2>
-                <p>Quantum Control of Nuclei Group</p>
-                <a href="{{ "/people/" | relURL }}">Meet the group <span aria-hidden="true">↗</span></a>
-            </div>
-        </div>
-    </div>
-    <button class="qcn-carousel-arrow qcn-carousel-prev" type="button"
-            aria-label="Previous photograph">&#10094;</button>
-    <button class="qcn-carousel-arrow qcn-carousel-next" type="button"
-            aria-label="Next photograph">&#10095;</button>
-    <div class="qcn-carousel-dots" aria-label="Choose photograph">
-        <button type="button" class="is-active" aria-label="Show group meeting" aria-current="true"></button>
-        <button type="button" aria-label="Show group dinner"></button>
     </div>
 </section>
-
-<script src="{{ "js/qcn-carousel.js?v=20261105-1" | relURL }}" defer></script>
 
 <!-- =========================================================
      WELCOME / ABOUT
